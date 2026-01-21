@@ -64,7 +64,7 @@ function inefficientArrayBuilding(n = 1000) {
 function inefficientObjectAccess(obj, keys) {
     const results = [];
     for (const key of keys) {
-        if (obj.hasOwnProperty(key)) {
+        if (Object.prototype.hasOwnProperty.call(obj, key)) {
             results.push(obj[key]);
         } else {
             results.push(undefined);

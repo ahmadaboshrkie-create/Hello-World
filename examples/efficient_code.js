@@ -52,18 +52,19 @@ function efficientFiltering(numbers) {
 }
 
 /**
- * EFFICIENT: Caching array length or using for...of
+ * EFFICIENT: Using reduce() for array operations
  */
 function efficientLoopPattern(arr) {
-    let sum = 0;
-    const len = arr.length;  // Cache length
-    for (let i = 0; i < len; i++) {
-        sum += arr[i];
-    }
-    return sum;
+    // Best approach: use reduce
+    return arr.reduce((sum, val) => sum + val, 0);
     
-    // Or even better, use reduce:
-    // return arr.reduce((sum, val) => sum + val, 0);
+    // Alternative: Cache length in manual loops
+    // let sum = 0;
+    // const len = arr.length;
+    // for (let i = 0; i < len; i++) {
+    //     sum += arr[i];
+    // }
+    // return sum;
 }
 
 // Benchmark helper
